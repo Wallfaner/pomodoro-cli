@@ -221,7 +221,7 @@ def main(stdscr):
 def cli_main():
     args = sys.argv[1:]
     if "--help" in args or "-h" in args:
-        print("uso: python pomodoro.py [--work N] [--break N] [--long N]")
+        print("uso: python3 pomodoro.py [--work N] [--break N] [--long N]")
         print("  --work N    minutos de foco (padrão: 25)")
         print("  --break N   pausa curta em minutos (padrão: 5)")
         print("  --long N    pausa longa em minutos (padrão: 15)")
