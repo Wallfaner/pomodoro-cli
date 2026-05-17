@@ -110,7 +110,7 @@ def run_phase(stdscr, label, duration_sec, art, color_pair, session_num, total_s
             stdscr.addstr(row, max(0, (w - len(bar)) // 2), bar)
         row += 2
 
-        info = f"Sessão {session_num} de {total_sessions} completadas hoje"
+        info = f"Sessão {session_num}  •  {total_sessions} concluídas no histórico"
         if row < h:
             stdscr.addstr(row, max(0, (w - len(info)) // 2), info,
                           curses.color_pair(3))
